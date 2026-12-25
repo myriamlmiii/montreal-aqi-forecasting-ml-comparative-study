@@ -1,0 +1,132 @@
+{
+  "input": [
+    4,
+    "Evening spike"
+  ],
+  "output": {
+    "predictions": [
+      {
+        "hour": 4,
+        "actual": 28,
+        "mean": 33.25,
+        "last": 32
+      },
+      {
+        "hour": 5,
+        "actual": 26,
+        "mean": 32.25,
+        "last": 28
+      },
+      {
+        "hour": 6,
+        "actual": 24,
+        "mean": 30.25,
+        "last": 26
+      },
+      {
+        "hour": 7,
+        "actual": 28,
+        "mean": 27.5,
+        "last": 24
+      },
+      {
+        "hour": 8,
+        "actual": 38,
+        "mean": 26.5,
+        "last": 28
+      },
+      {
+        "hour": 9,
+        "actual": 43,
+        "mean": 29,
+        "last": 38
+      },
+      {
+        "hour": 10,
+        "actual": 46,
+        "mean": 33.25,
+        "last": 43
+      },
+      {
+        "hour": 11,
+        "actual": 43,
+        "mean": 38.75,
+        "last": 46
+      },
+      {
+        "hour": 12,
+        "actual": 39,
+        "mean": 42.5,
+        "last": 43
+      },
+      {
+        "hour": 13,
+        "actual": 41,
+        "mean": 42.75,
+        "last": 39
+      },
+      {
+        "hour": 14,
+        "actual": 44,
+        "mean": 42.25,
+        "last": 41
+      },
+      {
+        "hour": 15,
+        "actual": 47,
+        "mean": 41.75,
+        "last": 44
+      },
+      {
+        "hour": 16,
+        "actual": 48,
+        "mean": 42.75,
+        "last": 47
+      },
+      {
+        "hour": 17,
+        "actual": 50,
+        "mean": 45,
+        "last": 48
+      },
+      {
+        "hour": 18,
+        "actual": 79,
+        "mean": 47.25,
+        "last": 50
+      },
+      {
+        "hour": 19,
+        "actual": 92,
+        "mean": 56,
+        "last": 79
+      },
+      {
+        "hour": 20,
+        "actual": 83,
+        "mean": 67.25,
+        "last": 92
+      },
+      {
+        "hour": 21,
+        "actual": 66,
+        "mean": 76,
+        "last": 83
+      },
+      {
+        "hour": 22,
+        "actual": 44,
+        "mean": 80,
+        "last": 66
+      },
+      {
+        "hour": 23,
+        "actual": 42,
+        "mean": 71.25,
+        "last": 44
+      }
+    ],
+    "meanError": 12.1,
+    "lastError": 7
+  }
+}
