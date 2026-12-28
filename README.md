@@ -15,6 +15,27 @@ node --test demo/air.test.cjs
 
 [Implementation](demo/air.js) · [Tests](demo/air.test.cjs) · [Example input and output](demo/example.json)
 
+## Compare the same forecast hours
+
+A 4-hour moving average can start forecasting at hour 4. A 12-hour average must wait until hour 12. Comparing their default errors would mix two effects, the choice of window and the choice of hours.
+
+The [comparison script](demo/compare-windows.cjs) scores all five windows on hours 12 through 23. It also scores the last observed value on those same hours. Run both scenarios and the [regression tests](demo/compare-windows.test.cjs) from the repository root.
+
+```sh
+node demo/compare-windows.cjs
+node --test demo/air.test.cjs demo/compare-windows.test.cjs
+```
+
+| History | Calm day MAE | Evening spike MAE |
+| --- | ---: | ---: |
+| Last observation | 2.750 | 8.917 |
+| 2 hours | 3.667 | 12.000 |
+| 4 hours | 4.479 | 15.104 |
+| 8 hours | 5.771 | 15.521 |
+| 12 hours | 7.611 | 17.319 |
+
+On these synthetic examples, the last observation gives the smallest mean absolute error. The four-hour average lags behind a sudden change. At hour 18, it predicts 47.25 from the preceding four values in both scenarios, even though the observed values differ. A test checks this explicitly to catch accidental use of the target hour.
+
 **Original project stack** · Gradient boosting · Time series
 
 ---
